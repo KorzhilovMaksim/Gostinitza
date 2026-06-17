@@ -1,0 +1,350 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.11">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКлиента" id="3">
+			<UserVisible>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">false</xr:Value>
+				<xr:Value name="Role.Портье">false</xr:Value>
+			</UserVisible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа клиента</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа клиента</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<HorizontalSpacing>Double</HorizontalSpacing>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКлиентаРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<UsualGroup name="Меню" id="27">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Меню</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Меню</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="МенюРасширеннаяПодсказка" id="28"/>
+					<ChildItems>
+						<Button name="ЗабронироватьНомер" id="1">
+							<Type>UsualButton</Type>
+							<UserVisible>
+								<xr:Common>true</xr:Common>
+								<xr:Value name="Role.Администратор">true</xr:Value>
+							</UserVisible>
+							<CommandName>Form.Command.ЗабронироватьНомер</CommandName>
+							<ExtendedTooltip name="ЗабронироватьНомерРасширеннаяПодсказка" id="2"/>
+						</Button>
+						<Button name="ПосмотретьНомера" id="29">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПосмотретьНомера</CommandName>
+							<ExtendedTooltip name="ПосмотретьНомераРасширеннаяПодсказка" id="30"/>
+						</Button>
+						<Button name="ДополнительныеУслуги" id="31">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ДополнительныеУслуги</CommandName>
+							<ExtendedTooltip name="ДополнительныеУслугиРасширеннаяПодсказка" id="32"/>
+						</Button>
+						<Button name="МоиБронирования" id="33">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.МоиБронирования</CommandName>
+							<ExtendedTooltip name="МоиБронированияРасширеннаяПодсказка" id="34"/>
+						</Button>
+						<Button name="МоиПроживания" id="35">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.МоиПроживания</CommandName>
+							<ExtendedTooltip name="МоиПроживанияРасширеннаяПодсказка" id="36"/>
+						</Button>
+						<Button name="МоиОплаты" id="37">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.МоиОплаты</CommandName>
+							<ExtendedTooltip name="МоиОплатыРасширеннаяПодсказка" id="38"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="МоиДанные" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мои данные</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мои данные</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="МоиДанныеРасширеннаяПодсказка" id="6"/>
+					<ChildItems>
+						<InputField name="Логин" id="7">
+							<DataPath>Логин</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="ЛогинКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ЛогинРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="ДатаРегистрации" id="16">
+							<DataPath>ДатаРегистрации</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="ДатаРегистрацииКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ДатаРегистрацииРасширеннаяПодсказка" id="18"/>
+						</InputField>
+						<InputField name="Телефон" id="10">
+							<DataPath>Телефон</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Mask>+7 (999) 999-99-99</Mask>
+							<ContextMenu name="ТелефонКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="Email" id="13">
+							<DataPath>Email</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="EmailКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="EmailРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<InputField name="НовыйПароль" id="19">
+							<DataPath>НовыйПароль</DataPath>
+							<PasswordMode>true</PasswordMode>
+							<ContextMenu name="НовыйПарольКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="НовыйПарольРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="Подтверждение" id="22">
+							<DataPath>Подтверждение</DataPath>
+							<PasswordMode>true</PasswordMode>
+							<ContextMenu name="ПодтверждениеКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ПодтверждениеРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<Button name="СохранитьДанные" id="25">
+							<Type>UsualButton</Type>
+							<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+							<CommandName>Form.Command.СохранитьДанные</CommandName>
+							<ExtendedTooltip name="СохранитьДанныеРасширеннаяПодсказка" id="26"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Логин" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Логин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Телефон" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телефон</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Email" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Email</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаРегистрации" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата регистрации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НовыйПароль" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новый пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Подтверждение" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подтверждение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗабронироватьНомер" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Забронировать номер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Забронировать номер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗабронироватьНомер</Action>
+		</Command>
+		<Command name="СохранитьДанные" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить данные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить данные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьДанные</Action>
+		</Command>
+		<Command name="ПосмотретьНомера" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть номера</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть номера</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосмотретьНомера</Action>
+		</Command>
+		<Command name="ДополнительныеУслуги" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные услуги</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные услуги</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДополнительныеУслуги</Action>
+		</Command>
+		<Command name="МоиБронирования" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои бронирования</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои бронирования</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>МоиБронирования</Action>
+		</Command>
+		<Command name="МоиПроживания" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои проживания</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои проживания</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>МоиПроживания</Action>
+		</Command>
+		<Command name="МоиОплаты" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои оплаты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мои оплаты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>МоиОплаты</Action>
+		</Command>
+	</Commands>
+</Form>

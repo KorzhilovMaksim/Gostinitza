@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.11">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаВыселить" id="56">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Выселить</CommandName>
+				<ExtendedTooltip name="ФормаВыселитьРасширеннаяПодсказка" id="57"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Клиент" id="7">
+			<DataPath>Объект.Клиент</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="КлиентКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="НомерНомера" id="10">
+			<DataPath>Объект.НомерНомера</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="НомерНомераКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="НомерНомераРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Бронирование" id="13">
+			<DataPath>Объект.Бронирование</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="БронированиеКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="БронированиеРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ДатаЗаезда" id="16">
+			<DataPath>Объект.ДатаЗаезда</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="ДатаЗаездаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ДатаЗаездаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="ДатаВыезда" id="19">
+			<DataPath>Объект.ДатаВыезда</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="ДатаВыездаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ДатаВыездаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="Статус" id="50">
+			<DataPath>Объект.Статус</DataPath>
+			<HorizontalStretch>true</HorizontalStretch>
+			<ContextMenu name="СтатусКонтекстноеМеню" id="51"/>
+			<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="52"/>
+		</InputField>
+		<Table name="ДополнительныеУслуги" id="22">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ДополнительныеУслуги</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ДополнительныеУслугиКонтекстноеМеню" id="23"/>
+			<AutoCommandBar name="ДополнительныеУслугиКоманднаяПанель" id="24"/>
+			<ExtendedTooltip name="ДополнительныеУслугиРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="ДополнительныеУслугиСтрокаПоиска" id="26">
+				<AdditionSource>
+					<Item>ДополнительныеУслуги</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДополнительныеУслугиСтрокаПоискаКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="ДополнительныеУслугиСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ДополнительныеУслугиСостояниеПросмотра" id="29">
+				<AdditionSource>
+					<Item>ДополнительныеУслуги</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДополнительныеУслугиСостояниеПросмотраКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ДополнительныеУслугиСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ДополнительныеУслугиУправлениеПоиском" id="32">
+				<AdditionSource>
+					<Item>ДополнительныеУслуги</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ДополнительныеУслугиУправлениеПоискомКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ДополнительныеУслугиУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ДополнительныеУслугиНомерСтроки" id="35">
+					<DataPath>Объект.ДополнительныеУслуги.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДополнительныеУслугиНомерСтрокиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ДополнительныеУслугиНомерСтрокиРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<InputField name="ДополнительныеУслугиУслуга" id="38">
+					<DataPath>Объект.ДополнительныеУслуги.Услуга</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДополнительныеУслугиУслугаКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ДополнительныеУслугиУслугаРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ДополнительныеУслугиДата" id="41">
+					<DataPath>Объект.ДополнительныеУслуги.Дата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДополнительныеУслугиДатаКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ДополнительныеУслугиДатаРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ДополнительныеУслугиСумма" id="47">
+					<DataPath>1/0:d110ac9a-81d9-4872-847a-3836629f4649/0:e93ea866-66ac-4c27-b461-7c9a368b268c</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДополнительныеУслугиСуммаКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ДополнительныеУслугиСуммаРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ДополнительныеУслугиКоличество" id="53">
+					<DataPath>Объект.ДополнительныеУслуги.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<MinValue xsi:type="xs:decimal">1</MinValue>
+					<ContextMenu name="ДополнительныеУслугиКоличествоКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ДополнительныеУслугиКоличествоРасширеннаяПодсказка" id="55"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Проживание</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Выселить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выселить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выселить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Выселить</Action>
+		</Command>
+	</Commands>
+</Form>

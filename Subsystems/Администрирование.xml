@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.11">
+	<Subsystem uuid="de08897a-07e6-483a-a69f-a193b048eb1e">
+		<Properties>
+			<Name>Администрирование</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Администрирование</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<IncludeHelpInContents>true</IncludeHelpInContents>
+			<IncludeInCommandInterface>true</IncludeInCommandInterface>
+			<Explanation/>
+			<Picture/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Клиенты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Номера</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЦеныНомеров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Услуги</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">2c4e9286-79ed-4b2c-a25f-73f1c187213b</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">0503ba44-417a-492e-9937-06ba178a7dc3</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">169b1c55-6e1e-4cbc-b803-9a83e7bf06b0</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">defe8876-14b2-48f7-a399-8a6e45deda3a</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">e2a1807b-3972-4880-b4ac-721fb038c3b3</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">70700270-c99d-4345-88f8-ae045e80705f</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">67d90af6-d566-460a-8dbc-2d3567da5dfb</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.ГородГостиницы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.НазваниеГостиницы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.АдресГостиницы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.ФИОДиректора</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.КассовыйОтчет</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.НомерСчета</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОтделениеБанка</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects/>
+	</Subsystem>
+</MetaDataObject>
